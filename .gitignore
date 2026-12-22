@@ -13,3 +13,7 @@ node_modules/
 .DS_Store
 
 .fuse/*
+.boostgraph/boostgraph.db
+.boostgraph/boostgraph.db-shm
+.boostgraph/boostgraph.db-wal
+.boostgraph/boostgraph.db
