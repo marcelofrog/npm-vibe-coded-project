@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BMI Calculator</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="card">
+      <header>
+        <p class="eyebrow">Health check</p>
+        <h1>BMI Calculator</h1>
+        <p class="subtitle">Enter your height and weight to see your Body Mass Index.</p>
+      </header>
+
+      <form id="bmi-form" novalidate>
+        <div class="unit-toggle" role="group" aria-label="Unit system">
+          <button type="button" class="unit-btn active" data-units="metric">Metric</button>
+          <button type="button" class="unit-btn" data-units="imperial">Imperial</button>
+        </div>
+
+        <label>
+          <span id="height-label">Height (cm)</span>
+          <input
+            id="height"
+            name="height"
+            type="number"
+            min="1"
+            step="any"
+            placeholder="170"
+            required
+          />
+        </label>
+
+        <label>
+          <span id="weight-label">Weight (kg)</span>
+          <input
+            id="weight"
+            name="weight"
+            type="number"
+            min="1"
+            step="any"
+            placeholder="70"
+            required
+          />
+        </label>
+
+        <button type="submit" class="primary">Calculate BMI</button>
+      </form>
+
+      <section id="result" class="result hidden" aria-live="polite">
+        <p class="result-label">Your BMI</p>
+        <p id="bmi-value" class="bmi-value">—</p>
+        <p id="bmi-category" class="bmi-category">—</p>
+        <p id="bmi-hint" class="bmi-hint"></p>
+      </section>
+    </main>
+
+    <script src="/app.js"></script>
+  </body>
+</html>

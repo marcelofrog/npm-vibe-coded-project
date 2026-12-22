@@ -1,0 +1,26 @@
+{
+  "name": "bmi-calculator",
+  "version": "1.1.0",
+  "description": "Simple BMI calculator with a web UI",
+  "main": "server.js",
+  "files": [
+    "server.js",
+    "public"
+  ],
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "bmi",
+    "calculator"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "express": "^5.3.0",
+    "body-parser": "^1.20.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "axios": "^1.0.14"
+  }
+}

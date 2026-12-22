@@ -1,0 +1,15 @@
+# Local secrets and configuration (never commit)
+.env
+
+# Local record of what scripts/setup-jfrog.sh created (used by teardown)
+.jfrog/setup-state.json
+
+.jfrog/projects/*
+
+# Installed dependencies
+node_modules/
+
+# macOS
+.DS_Store
+
+.fuse/*
